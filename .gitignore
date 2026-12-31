@@ -8,4 +8,4 @@
 *.csv
 
 list_requirements.md
-tool_calling\tool_calling_structured_outputs.md
+tool_calling_structured_outputs.md
