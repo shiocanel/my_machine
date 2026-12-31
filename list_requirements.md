@@ -97,3 +97,23 @@ A practical, project-driven roadmap covering core LLM engineering, MLOps, backen
 - [ ] vLLM
 - [ ] Knowledge graphs
 - [ ] Pass test about the topic with a 90% or above score
+
+
+I know the bassics of ml/ai.
+I want to learn: [specific topic, e.g. "RAG: chunking, embeddings,
+vector search, re-ranking, citations"].
+I can spend about 2 hours a day, and I prefer free resources.
+
+Search the web and make me a learning plan for this one topic.
+Only include links you actually found in your search, and tell me
+if you couldn't verify something.
+
+Format, in order, as numbered blocks:
+- Each block has: what to learn (specific sub-skills, not "learn X"),
+  hours, and one main resource plus one backup (say if it's paid).
+- Tell me which part to write from scratch before using a library.
+- End with a hands-on build with measurable results (what to
+  measure, how much test data).
+- Add a "done when" checklist so I know when to move on.
+- Add a total time estimate and when to stop if I'm running over.
+- I want to write only what i got to learn, and the other stuff im going to get help by ai
